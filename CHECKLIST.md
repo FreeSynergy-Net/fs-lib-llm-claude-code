@@ -1,0 +1,7 @@
+# Checklist: fs-lib-llm-claude-code
+
+This repo is the bridge to Claude Code on the subscription path, behind the shared LLM contract.
+
+- [ ] AI-2: bridge to Claude Code (subscription path) with the conformance kit green - waits for AI-1 (LLM contract in fs-kernel-interfaces)
+
+Prepared with the help of an AI assistant (Claude).
