@@ -1,8 +1,5 @@
 # Checklist: fs-lib-llm-claude-code
 
-This repo is the bridge to Claude Code on the subscription path, behind the shared LLM contract.
-
-- [ ] AI-2: bridge to Claude Code (subscription path) with the conformance kit green - waits for AI-1 (LLM contract in fs-kernel-interfaces)
+- [x] 25.12. This repo is folded into `fs-module-ai-sessions`: every open card moved to `fs-module-ai-sessions/CHECKLIST.md` (user decision, lib folds). Nothing is left to do here; the repo waits for the archive step.
 
 Prepared with the help of an AI assistant (Claude).
-- [ ] 21.12. Claude Code bridge adapter for subscription use · Drives the installed Claude Code headless as a transport; deleted when no longer needed
